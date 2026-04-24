@@ -27,7 +27,7 @@ During BSCS I built strong programming foundations. Now combining CS + Biology t
 Want to work with Prof who is doing similar work at Tsinghua. My BSCS + Stats background is perfect fit.
 
 ### 📬 Contact for CSC 2027
-- **Email**: [your-email@gmail.com]
+- **Email**: [rimsha3malik1996@gmail.com]
 - **Location**: Rawalpindi, Pakistan
 - **Passport**: Will be ready May 2025 | **Transcript**: PMAS AAUR
 - **Available**: For MS Sept 2027 intake, Tsinghua University
