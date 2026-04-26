@@ -3,7 +3,7 @@
 
 **Aspiring Bioinformatics Researcher | Future CSC Scholar 2027** 🇨🇳
 
-Hi Prof! I'm a BSCS graduate from PMAS Arid Agriculture University, Rawalpindi with **3.47/4.00 CGPA**. After 8 years, I'm restarting my academic journey to pursue **MS in Bioinformatics** at Tsinghua University via CSC Scholarship.
+Hi Prof! I'm a BSCS graduate from PMAS Arid Agriculture University, Rawalpindi with **3.47/4.00 CGPA**. After 8 years, I'm restarting my academic journey to pursue **PhD in Bioinformatics** at Tsinghua University via CSC Scholarship.
 
 ### 🧬 Current Learning Path — Sept 2026 to March 2027
 - **Statistics for Bioinformatics**: Range, IQR, Outlier Detection ✅ Mastered
